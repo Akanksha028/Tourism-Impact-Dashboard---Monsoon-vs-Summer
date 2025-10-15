@@ -21,6 +21,7 @@ Eco-tourism and event participation
 The goal is to identify season-specific opportunities for better planning, marketing, and sustainable tourism growth.
 
 📈 Key Insights:
+
 🌦️ Seasonal Tourism Impact:
 
 Maharashtra attracts the highest number of tourists; Himachal Pradesh the lowest.
