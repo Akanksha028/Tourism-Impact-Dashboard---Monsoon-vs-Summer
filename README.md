@@ -1,12 +1,12 @@
 # Tourism-Impact-Dashboard---Monsoon-vs-Summer
-📊 Project Overview
+📊 Project Overview:
 
 The Tourism Impact Dashboard explores how seasonal changes — particularly Monsoon vs. Summer — affect tourism in India.
 It analyzes domestic vs. international visitors, revenue patterns, and infrastructure utilization (hotels, transport, eco-tourism).
 
 Using Power BI, the project visualizes data to support data-driven decisions for tourism boards, policy makers, and travel agencies.
 
-🎯 Objective
+🎯 Objective:
 
 To understand how weather and seasonal variation influence:
 
@@ -20,8 +20,8 @@ Eco-tourism and event participation
 
 The goal is to identify season-specific opportunities for better planning, marketing, and sustainable tourism growth.
 
-📈 Key Insights
-🌦️ Seasonal Tourism Impact
+📈 Key Insights:
+🌦️ Seasonal Tourism Impact:
 
 Maharashtra attracts the highest number of tourists; Himachal Pradesh the lowest.
 
@@ -33,7 +33,7 @@ Rainfall strongly affects tourist inflow — monsoon sees lower turnout in some 
 
 Top 5 Cities: Panaji records the highest tourist visits; Shimla the least among the top five.
 
-💼 Economic & Experience Insights
+💼 Economic & Experience Insights:
 
 Transport Mode: Air travel dominates, followed by rail and road.
 
@@ -45,7 +45,7 @@ Event Impact: Most tourists remain unaffected by seasonal events.
 
 Transport Growth: Continuous rise in all transport modes over the years.
 
-🧠 Learning Outcomes
+🧠 Learning Outcomes:
 
 This project helped develop:
 
