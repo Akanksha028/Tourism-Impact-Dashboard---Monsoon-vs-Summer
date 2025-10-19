@@ -1,6 +1,6 @@
 # Tourism-Impact-Dashboard---Monsoon-vs-Summer
 
-📊 Project Overview
+📊 Project Overview :
 
 The Tourism Impact Dashboard explores how seasonal changes — particularly Monsoon vs. Summer — affect tourism in India.
 It analyzes domestic vs. international visitors, revenue patterns, and infrastructure utilization (hotels, transport, eco-tourism).
@@ -9,7 +9,7 @@ Using Power BI, the project visualizes data to support data-driven decisions for
 
 
 
-🎯 Objective
+🎯 Objective :
 
 To understand how weather and seasonal variation influence:
 
@@ -25,7 +25,7 @@ The goal is to identify season-specific opportunities for better planning, marke
 
 
 
-📈 Key Insights
+📈 Key Insights :
 
 🌦️ Seasonal Tourism Impact
 
@@ -41,7 +41,7 @@ The goal is to identify season-specific opportunities for better planning, marke
 
 
 
-💼 Economic & Experience Insights
+💼 Economic & Experience Insights :
 
 • Transport Mode: Air travel dominates, followed by rail and road.
 
@@ -53,9 +53,11 @@ The goal is to identify season-specific opportunities for better planning, marke
 
 • Transport Growth: Continuous rise in all transport modes over the years.
 
-🧠 Learning Outcomes
+
+🧠 Learning Outcomes :
 
 This project helped develop:
+
 • Power BI dashboard design and storytelling
 
 • Seasonal and comparative data analysis
